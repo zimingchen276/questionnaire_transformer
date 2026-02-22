@@ -1,0 +1,19 @@
+# sensitive / machine-specific
+.ssh/
+.bash_history
+.vscode-server/
+.miniconda3/
+.conda/
+.cache/
+.local/
+.jupyter/
+.models/
+dataset_out/
+autodl-*/
+__pycache__/
+*.pyc
+*.log
+*.ckpt
+*.pth
+*.bin
+*.safetensors
